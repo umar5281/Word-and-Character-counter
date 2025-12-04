@@ -1,0 +1,37 @@
+ body{
+            background-color: #1e1e1e;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 500;
+        }
+        #text{
+            width: 50%;
+            height: 300px;
+            display: block;
+            margin: 0 auto;
+
+            /* justify-content: center;
+            display: flex;
+            align-items: center; */
+            
+        }
+        h1{
+            text-align: center;
+            color: white;
+        }
+        textarea{
+            background-color: #2c2c2c;
+            color: white;
+            font-size: 25px;
+        }
+        .counting{
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            word-spacing: 7px;
+        }
+        span{
+            color:  #ffcc00;
+        }
+        p{
+            color: white;
+        }
